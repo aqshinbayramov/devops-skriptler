@@ -1,4 +1,4 @@
-Aqshin Bayramov
+# Server yoxlama skriptleri
 haqqimda.sh
 yedek.sh
 yoxla.sh
