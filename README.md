@@ -1,4 +1,4 @@
-Aqshin Bayramov
+# Sirketin DevOps aletleri
 haqqimda.sh
 yedek.sh
 yoxla.sh
