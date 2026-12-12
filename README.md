@@ -1,8 +1,6 @@
-# Sirketin DevOps aletleri
-haqqimda.sh
-yedek.sh
-yoxla.sh
-## Skriptler
+# Sirketin DevOps aletleri - Server yoxlama skriptleri
+
+##Skriptler
 -haqqimda.sh
 -yedek.sh
 -yoxla.sh
